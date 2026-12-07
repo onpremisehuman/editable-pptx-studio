@@ -10,3 +10,11 @@ coverage/
 
 # Design Diversity templates: fetched from upstream, not redistributed here
 assets/design-library/design-diversity/*/template.pptx
+
+# 디자인 갤러리 미리보기(원작 템플릿 렌더, 로컬 전용)
+assets/design-library/gallery/
+assets/design-library/gallery.html
+
+# 로컬 편집기 백업·파이썬 캐시
+.markdown-desk-backups/
+__pycache__/
